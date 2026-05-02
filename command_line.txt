@@ -1,0 +1,5 @@
+mysql -u root -proot
+mysql -u root -proot < setup.sql
+javac -cp "lib/mysql-connector-j-9.6.0.jar:." ShoppingApp.java
+
+java -cp "lib/mysql-connector-j-9.6.0.jar:." ShoppingApp
